@@ -1,0 +1,18 @@
+A cofactor vector 0 0 -59976 0 -33624 0 0 59976 0 0 -14664 48288 -3128 0 0 14436 0 0 0 3128 0 -14436
+A rank 21 and bidegree bounds 108264 17564
+A cofactor vector -2312 0 0 -136 0 0 2312 0 0 0 136 0 0 0 -39372 17034 0 39372 -17034 0 0 0
+A rank 21 and bidegree bounds 2448 56406
+A cofactor vector 0 -9360 0 0 2304 -3168 0 0 9360 3168 -2304 0 0 15552 0 -360 -15552 0 360 0 0 0
+A rank 21 and bidegree bounds 14832 15912
+A cofactor vector 4284 0 0 9516 13896 0 -4284 0 0 0 -9516 -13896 0 -39372 0 -297 0 0 297 0 39372 0
+A rank 21 and bidegree bounds 27696 39669
+B cofactor vector 0 0 0 -39510 0 15300 0 0 39510 -15300 -3330 0 -972 0 0 252 3330 972 0 -252 0 0
+B rank 21 and bidegree bounds 54810 4554
+B cofactor vector 6804 0 0 0 -14728 0 -6804 0 0 14728 0 0 -9564 -30960 0 -18920 0 9564 0 18920 30960 0
+B rank 21 and bidegree bounds 21532 59444
+B cofactor vector 1152 0 -1152 -1080 0 0 0 1080 0 0 0 2160 0 0 -528 -936 -2160 0 0 0 528 936
+B rank 21 and bidegree bounds 2232 3624
+B cofactor vector 0 -18000 0 0 0 3720 18000 0 0 -3720 -24020 0 -6720 0 0 -260 0 6720 24020 260 0 0
+B rank 21 and bidegree bounds 21720 31000
+A total degree at least 164670
+B total degree at least 114254

@@ -1,0 +1,4 @@
+A: augmented matrices nonsingular
+A: all 22 deleted-row determinants nonzero for 0 < t <= 10^-7
+B: augmented matrices nonsingular
+B: all 22 deleted-row determinants nonzero for 0 < t <= 10^-7

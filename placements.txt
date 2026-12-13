@@ -1,0 +1,4 @@
+excesses  encounters  two blocks  with free cycle*  one block
+4+1             5244        4748               192        496
+3+2              660         616                56         44
+* Included in the two-block count.

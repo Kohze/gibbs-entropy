@@ -1,0 +1,12 @@
+d=1, 2 blocks by ordered core edge counts: {(7,): 2}
+d=2, 7 blocks by ordered core edge counts: {(7, 7): 1, (10,): 6}
+d=3, 1 blocks by ordered core edge counts: {(12,): 1}
+d=4, 28 blocks by ordered core edge counts: {(7, 12): 2, (9, 12): 2, (10, 10): 8, (10, 11): 2, (11, 10): 2, (12, 7): 2, (12, 9): 2, (15,): 8}
+excess edges admissible full-rank each-deleted-rank shapes
+1 7 6 4 1 2
+1 9 8 4 1 4
+2 10 29 6 4 4
+2 10 30 6 4 2
+2 11 37 6 4 4
+3 12 113 4 6 1
+4 15 493 1 4 8

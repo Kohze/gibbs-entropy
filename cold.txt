@@ -1,0 +1,12 @@
+Family A
+Minimum upper costs in order of increasing j: [(80, 20, 16, 20), (92, 26, 16, 20), (104, 32, 22, 24)]
+k=4, C(1)=(198, 58, 46, 42), slope=(92, 26, 16, 20), unique in D=(13,), a=(0, 0, 0, 0)
+k=3, C(1)=(186, 58, 40, 42), slope=(92, 26, 16, 20), unique in D=(3, 13), a=(0, 4, 0, 4)
+k=3, C(1)=(198, 52, 46, 42), slope=(80, 20, 16, 20), unique in D=(12, 13), a=(12, 0, 0, 0)
+All dominance, uniqueness, slope gap and exponent checks passed.
+Family B
+Minimum upper costs in order of increasing j: [(60, 35, 21, 20), (72, 41, 21, 20), (84, 47, 27, 24), (96, 53, 33, 30)]
+k=4, C(1)=(108, 110, 33, 64), slope=(84, 47, 27, 26), unique in D=(11,), a=(0, 0, 0, 0)
+k=4, C(1)=(120, 110, 39, 62), slope=(84, 47, 27, 24), unique in D=(13,), a=(0, 0, 0, 0)
+k=3, C(1)=(108, 104, 33, 58), slope=(72, 41, 21, 20), unique in D=(11, 13), a=(12, 0, 6, 0)
+All dominance, uniqueness, slope gap and exponent checks passed.

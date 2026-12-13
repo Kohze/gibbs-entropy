@@ -1,0 +1,2 @@
+A 165 cells, deleted rows then mixtures: 3 2 2 3 3 3 3 2 4 4 3 3 3 4 4 3 3 4 3 3 4 3 0 0 0
+B 165 cells, deleted rows then mixtures: 2 2 5 5 4 4 2 5 5 4 4 5 4 6 6 2 4 4 6 4 6 2 0 0

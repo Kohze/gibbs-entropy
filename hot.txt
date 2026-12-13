@@ -1,0 +1,4 @@
+A: first-row deletion determinant 27 modulo 241
+A: all 22 deleted-row determinants are nonzero
+B: first-row deletion determinant 71 modulo 241
+B: all 22 deleted-row determinants are nonzero

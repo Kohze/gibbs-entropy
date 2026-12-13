@@ -1,0 +1,13 @@
+1 1 verified minors of sizes 8 and 8 Jacobian residue 868331
+1 2 verified minors of sizes 13 and 14 Jacobian residue 554119
+1 3 verified minors of sizes 18 and 20 Jacobian residue 379619
+1 4 verified minors of sizes 23 and 26 Jacobian residue 686381
+1 5 verified minors of sizes 28 and 32 Jacobian residue 466665
+2 1 verified minors of sizes 13 and 14 Jacobian residue 542635
+3 1 verified minors of sizes 18 and 20 Jacobian residue 419095
+4 1 verified minors of sizes 23 and 26 Jacobian residue 220615
+5 1 verified minors of sizes 28 and 32 Jacobian residue 775181
+2 2 verified minors of sizes 21 and 24 Jacobian residue 348828
+2 3 verified minors of sizes 29 and 33 Jacobian residue 24286
+3 2 verified minors of sizes 29 and 33 Jacobian residue 106228
+All 24 determinants and all 12 tabulated residues verified.

@@ -1,0 +1,37 @@
+(2, 1) temperatures 7 positive excess 1 incidence rank 13 functional rank with joint entropies 21
+(2, 2) temperatures 12 positive excess 3 incidence rank 21 functional rank with joint entropies 36
+(1, 5) temperatures 16 positive excess 4 incidence rank 28 functional rank with joint entropies 48
+(2, 3) temperatures 17 positive excess 5 incidence rank 29 functional rank with joint entropies 50
+  All 17 active conditional-row deletions have full row rank.
+A temperatures 16 positive excess 5 incidence rank 27 functional rank with joint entropies 47
+  All 22 active conditional-row deletions have full row rank.
+B temperatures 16 positive excess 5 incidence rank 27 functional rank with joint entropies 47
+  All 22 active conditional-row deletions have full row rank.
+A(2,1) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.
+B(2,1) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.
+A(3,2) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.
+B(3,2) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.
+A(9,4) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.
+B(9,4) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.
+A(11,1) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.
+B(11,1) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.
+A(11,10) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.
+B(11,10) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.
+A(101,1) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.
+B(101,1) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.
+A(101,100) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.
+B(101,100) temperatures 22 positive excess 5 incidence rank 39 functional rank with joint entropies 65
+  All 22 active conditional-row deletions have full row rank.

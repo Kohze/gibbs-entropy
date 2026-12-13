@@ -1,0 +1,6 @@
+A: fixed mixtures nonsingular
+A: t>=10, signs in deletion order 0-21: --+-+-++-+-+++-+--+++-
+A: maximum certified tail ratio <= 376/1000
+B: fixed mixtures nonsingular
+B: t>=10, signs in deletion order 0-21: +--+-+--+---++--++++++
+B: maximum certified tail ratio <= 370/1000

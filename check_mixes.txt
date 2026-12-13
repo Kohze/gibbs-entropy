@@ -1,0 +1,7 @@
+A common-zero and triangle exclusions: 10 219
+A admissible pairs: [(0, 2), (2, 6)]
+B common-zero and triangle exclusions: 10 221
+B admissible pairs: []
+A at ratio 6/5: all pairs excluded
+B: excluded 400 triples meeting a dominant cold row
+A: rejected direction has two sign changes inside (0.515,0.519)

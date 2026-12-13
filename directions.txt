@@ -1,0 +1,4 @@
+A square tree edges 11 minimum minor 18096
+A strip tree edges 9 minimum minor 9900
+B square tree edges 11 minimum minor 11532
+B strip tree edges 9 minimum minor 6600

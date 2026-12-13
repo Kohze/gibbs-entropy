@@ -1,0 +1,4 @@
+A k 4 least cost x12 (198, 60, 52, 46) first deletions [0, 6]
+A k 3 least cost x12 (186, 58, 46, 42) first deletions [0, 6]
+B k 4 least cost x12 (108, 112, 33, 64) first deletions [7]
+B k 3 least cost x12 (108, 106, 33, 58) first deletions [7]

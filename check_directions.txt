@@ -1,0 +1,4 @@
+A square 11 edges, smallest minor 18096
+A strip 9 edges, smallest minor 9900
+B square 11 edges, smallest minor 11532
+B strip 9 edges, smallest minor 6600

@@ -1,0 +1,6 @@
+A square, strip and mixed ranks 51 30 99
+A rows 12 16 disjoint ratio bounds 1.089 1.090 1.097 1.098
+A rows 15 18 disjoint ratio bounds 35 36 429 430
+B square, strip and mixed ranks 51 30 99
+B rows 6 0 disjoint ratio bounds 0.985 0.986 0.906 0.907
+B rows 9 4 disjoint ratio bounds 2 3 93 94
